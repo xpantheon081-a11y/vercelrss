@@ -206,7 +206,7 @@
         "vite-tsconfig-paths": "6.1.1",
         "vitest": "4.1.6",
         "wrangler": "4.92.0",
-        "yaml-eslint-parser": "2.0.0"
+        "yaml-eslint-parser": "2.1.0"
     },
     "lint-staged": {
         "!(*.ts|*.tsx|*.js|*.cjs|*.mjs|*.yml)": [
